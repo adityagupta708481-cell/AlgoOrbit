@@ -1,0 +1,977 @@
+[
+  {
+    "slug": "google",
+    "name": "Google",
+    "tier": "tier1_product",
+    "min_readiness": 82.0,
+    "focus_topics": [
+      "Graphs",
+      "Dynamic Programming",
+      "Trees",
+      "Binary Search",
+      "Sliding Window",
+      "Strings"
+    ],
+    "jd_text": "Software Engineer University Graduate role requiring deep algorithmic problem solving in graphs, dynamic programming, trees, binary search, distributed systems, operating systems, computer networks, and clean object-oriented design in C++, Java, Go, or Python."
+  },
+  {
+    "slug": "amazon",
+    "name": "Amazon",
+    "tier": "tier1_product",
+    "min_readiness": 76.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Graphs",
+      "Heap / Priority Queue",
+      "Dynamic Programming",
+      "OOP"
+    ],
+    "jd_text": "SDE-1 role focused on scalable backend services, data structures and algorithms including trees, graphs, heaps, dynamic programming, low-level object-oriented design, DBMS indexing, concurrency, and strong debugging skills."
+  },
+  {
+    "slug": "microsoft",
+    "name": "Microsoft",
+    "tier": "tier1_product",
+    "min_readiness": 78.0,
+    "focus_topics": [
+      "Trees",
+      "Linked List",
+      "Dynamic Programming",
+      "Strings",
+      "Graphs",
+      "OS"
+    ],
+    "jd_text": "Software Engineer role building cloud and developer platforms. Expects mastery of trees, linked lists, graphs, strings, dynamic programming, operating systems internals, multithreading, networking fundamentals, and system design basics."
+  },
+  {
+    "slug": "atlassian",
+    "name": "Atlassian",
+    "tier": "tier1_product",
+    "min_readiness": 78.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Heap / Priority Queue",
+      "Graphs",
+      "Trie",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Grad Software Engineer role emphasizing practical data structures (hash maps, heaps, tries, graphs), clean modular low-level design, rate limiters, concurrency control, relational databases, and collaborative engineering."
+  },
+  {
+    "slug": "uber",
+    "name": "Uber",
+    "tier": "tier1_product",
+    "min_readiness": 80.0,
+    "focus_topics": [
+      "Graphs",
+      "Dynamic Programming",
+      "Binary Search",
+      "Heap / Priority Queue",
+      "Union Find",
+      "CN"
+    ],
+    "jd_text": "Software Engineer I working on real-time dispatch and geospatial platforms. Requires strong algorithmic efficiency in graphs, shortest paths, dynamic programming, union find, binary search, concurrency, and high-throughput networking."
+  },
+  {
+    "slug": "flipkart",
+    "name": "Flipkart",
+    "tier": "mid_tier",
+    "min_readiness": 72.0,
+    "focus_topics": [
+      "Dynamic Programming",
+      "Trees",
+      "Graphs",
+      "Greedy",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "SDE-1 e-commerce engineering role testing machine coding low-level design, SOLID principles, DSA problem solving in DP, trees, graphs, greedy algorithms, and database transactions and indexing."
+  },
+  {
+    "slug": "razorpay",
+    "name": "Razorpay",
+    "tier": "mid_tier",
+    "min_readiness": 70.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Graphs",
+      "Stack & Queue",
+      "DBMS",
+      "CN",
+      "OOP"
+    ],
+    "jd_text": "Backend Engineer Fintech role focused on payment APIs, ACID transactions, isolation levels, idempotency, REST/HTTP security, hash maps, stacks, queues, graphs, and clean service architecture."
+  },
+  {
+    "slug": "swiggy",
+    "name": "Swiggy",
+    "tier": "mid_tier",
+    "min_readiness": 68.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Sliding Window",
+      "Trees",
+      "Graphs",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Associate Software Development Engineer working on logistics and marketplace services. Emphasizes machine coding, object-oriented design, sliding window, trees, graphs, SQL optimization, and caching."
+  },
+  {
+    "slug": "zomato",
+    "name": "Zomato",
+    "tier": "mid_tier",
+    "min_readiness": 68.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Binary Search",
+      "Two Pointers",
+      "Dynamic Programming",
+      "DBMS",
+      "OS"
+    ],
+    "jd_text": "Software Development Engineer role requiring strong problem solving across arrays, binary search, two pointers, dynamic programming, relational databases, Linux OS fundamentals, and full-stack web delivery."
+  },
+  {
+    "slug": "phonepe",
+    "name": "PhonePe",
+    "tier": "mid_tier",
+    "min_readiness": 72.0,
+    "focus_topics": [
+      "Graphs",
+      "Dynamic Programming",
+      "Trees",
+      "DBMS",
+      "OS",
+      "CN"
+    ],
+    "jd_text": "Software Engineer role building high-scale UPI payments infrastructure. Tests graphs, dynamic programming, trees, operating system concurrency, database ACID guarantees, and distributed networking."
+  },
+  {
+    "slug": "tcs-digital",
+    "name": "TCS Digital",
+    "tier": "services",
+    "min_readiness": 58.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Two Pointers",
+      "Sorting",
+      "DBMS",
+      "OOP"
+    ],
+    "jd_text": "Digital Systems Engineer role assessing quantitative aptitude, logical reasoning, coding proficiency in arrays, strings, sorting, two pointers, SQL queries, normalization, and core OOP concepts."
+  },
+  {
+    "slug": "infosys-sp",
+    "name": "Infosys Specialist Programmer",
+    "tier": "services",
+    "min_readiness": 62.0,
+    "focus_topics": [
+      "Dynamic Programming",
+      "Greedy",
+      "Arrays & Hashing",
+      "Graphs",
+      "DBMS",
+      "OS"
+    ],
+    "jd_text": "Specialist Programmer track evaluating competitive programming in greedy, dynamic programming, arrays, graphs, along with DBMS SQL queries, OS fundamentals, and full-stack development skills."
+  },
+  {
+    "slug": "deloitte",
+    "name": "Deloitte",
+    "tier": "services",
+    "min_readiness": 55.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "SQL & Databases",
+      "DBMS",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "Technology Analyst role focusing on enterprise software engineering, SQL and relational databases, object-oriented programming, web networking basics, arrays/strings coding, and aptitude reasoning."
+  },
+  {
+    "slug": "accenture-ase",
+    "name": "Accenture ASE",
+    "tier": "services",
+    "min_readiness": 52.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Sorting",
+      "OOP",
+      "DBMS",
+      "CN"
+    ],
+    "jd_text": "Associate Software Engineer role testing cognitive aptitude, pseudocode, arrays and strings fundamentals, OOP pillars, DBMS basics, cloud concepts, and clear technical communication."
+  },
+  {
+    "slug": "cognizant-genc-next",
+    "name": "Cognizant GenC Next",
+    "tier": "services",
+    "min_readiness": 56.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Linked List",
+      "Stack & Queue",
+      "SQL & Databases",
+      "DBMS",
+      "OOP"
+    ],
+    "jd_text": "GenC Next developer role emphasizing practical coding in arrays, linked lists, stacks, queues, SQL joins and aggregation, object-oriented programming, and REST API fundamentals."
+  },
+  {
+    "slug": "meta",
+    "name": "Meta",
+    "tier": "tier1_product",
+    "min_readiness": 83.0,
+    "focus_topics": [
+      "Graphs",
+      "Trees",
+      "Strings",
+      "Arrays & Hashing",
+      "Sliding Window",
+      "Dynamic Programming"
+    ],
+    "jd_text": "Software Engineer University Grad focused on high-speed algorithmic coding in graphs, trees, strings, hash maps, sliding window, distributed social-scale backend infrastructure, and clean bug-free execution."
+  },
+  {
+    "slug": "apple",
+    "name": "Apple",
+    "tier": "tier1_product",
+    "min_readiness": 81.0,
+    "focus_topics": [
+      "OS",
+      "Trees",
+      "Graphs",
+      "Linked List",
+      "Bit Manipulation",
+      "OOP"
+    ],
+    "jd_text": "Software Development Engineer working on systems, frameworks, and cloud services. Emphasizes operating systems internals, memory management, trees, graphs, bit manipulation, concurrency, and C++/Swift design."
+  },
+  {
+    "slug": "netflix",
+    "name": "Netflix",
+    "tier": "tier1_product",
+    "min_readiness": 82.0,
+    "focus_topics": [
+      "Graphs",
+      "Heap / Priority Queue",
+      "CN",
+      "DBMS",
+      "OS",
+      "OOP"
+    ],
+    "jd_text": "New Grad Software Engineer building resilient streaming and content delivery microservices. Tests distributed systems, caching, heaps, graphs, networking protocols, fault tolerance, and clean Java/Python engineering."
+  },
+  {
+    "slug": "nvidia",
+    "name": "NVIDIA",
+    "tier": "tier1_product",
+    "min_readiness": 81.0,
+    "focus_topics": [
+      "OS",
+      "Bit Manipulation",
+      "Arrays & Hashing",
+      "Graphs",
+      "Dynamic Programming",
+      "CN"
+    ],
+    "jd_text": "Systems & AI Infrastructure Software Engineer role testing C/C++, operating systems, memory hierarchy, parallelism, bit manipulation, graphs, dynamic programming, and GPU/compute pipeline optimization."
+  },
+  {
+    "slug": "stripe",
+    "name": "Stripe",
+    "tier": "tier1_product",
+    "min_readiness": 80.0,
+    "focus_topics": [
+      "Strings",
+      "Arrays & Hashing",
+      "DBMS",
+      "CN",
+      "OOP",
+      "Stack & Queue"
+    ],
+    "jd_text": "Software Engineer New Grad emphasizing practical debugging, HTTP/REST API integration, idempotent payment ledgers, string parsing, hash maps, relational databases, and clean production-grade code."
+  },
+  {
+    "slug": "adobe",
+    "name": "Adobe",
+    "tier": "tier1_product",
+    "min_readiness": 76.0,
+    "focus_topics": [
+      "Trees",
+      "Dynamic Programming",
+      "Strings",
+      "OS",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Member of Technical Staff role for creative and document cloud products. Evaluates trees, dynamic programming, strings, operating systems, C++/Java OOP design, and core computer science fundamentals."
+  },
+  {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "tier": "tier1_product",
+    "min_readiness": 75.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Graphs",
+      "DBMS",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "Associate Member of Technical Staff building multi-tenant CRM cloud services. Tests data structures, trees, graphs, SQL indexing, object-oriented design patterns, and distributed API scalability."
+  },
+  {
+    "slug": "oracle",
+    "name": "Oracle",
+    "tier": "tier1_product",
+    "min_readiness": 74.0,
+    "focus_topics": [
+      "DBMS",
+      "SQL & Databases",
+      "Trees",
+      "Graphs",
+      "OS",
+      "OOP"
+    ],
+    "jd_text": "Server Technologies & OCI Software Engineer role focusing on relational database internals, B-trees, query optimization, operating systems, concurrency, graphs, and Java/C++ engineering."
+  },
+  {
+    "slug": "linkedin",
+    "name": "LinkedIn",
+    "tier": "tier1_product",
+    "min_readiness": 79.0,
+    "focus_topics": [
+      "Graphs",
+      "Trees",
+      "Heap / Priority Queue",
+      "Dynamic Programming",
+      "DBMS",
+      "OS"
+    ],
+    "jd_text": "Software Engineer role on economic graph and feed ranking systems. Requires strong proficiency in graphs, shortest paths, trees, heaps, dynamic programming, multithreading, and distributed storage."
+  },
+  {
+    "slug": "airbnb",
+    "name": "Airbnb",
+    "tier": "tier1_product",
+    "min_readiness": 81.0,
+    "focus_topics": [
+      "Graphs",
+      "Dynamic Programming",
+      "Trie",
+      "Arrays & Hashing",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Software Engineer role building global travel marketplace search and booking engines. Assesses graphs, tries, dynamic programming, clean object-oriented modeling, and transactional database reliability."
+  },
+  {
+    "slug": "databricks",
+    "name": "Databricks",
+    "tier": "tier1_product",
+    "min_readiness": 83.0,
+    "focus_topics": [
+      "Graphs",
+      "Trees",
+      "Dynamic Programming",
+      "OS",
+      "DBMS",
+      "CN"
+    ],
+    "jd_text": "Software Engineer New Grad building distributed data lakehouse and Spark query engines. Tests advanced DSA in trees, graphs, DP, concurrency, storage internals, and systems programming."
+  },
+  {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "tier": "tier1_product",
+    "min_readiness": 82.0,
+    "focus_topics": [
+      "DBMS",
+      "OS",
+      "Trees",
+      "Graphs",
+      "Binary Search",
+      "OOP"
+    ],
+    "jd_text": "Software Engineer role on cloud data warehouse execution and storage layers. Emphasizes C++/Java systems programming, DBMS transactions, B-trees, graphs, binary search, and memory efficiency."
+  },
+  {
+    "slug": "goldman-sachs",
+    "name": "Goldman Sachs",
+    "tier": "tier1_product",
+    "min_readiness": 77.0,
+    "focus_topics": [
+      "Dynamic Programming",
+      "Arrays & Hashing",
+      "Graphs",
+      "Math & Probability",
+      "DBMS",
+      "OOP"
+    ],
+    "jd_text": "Engineering Analyst role in quantitative finance and low-latency trading platforms. Evaluates dynamic programming, arrays, graphs, probability/math puzzles, Java/C++ OOP, and database fundamentals."
+  },
+  {
+    "slug": "jpmorgan-chase",
+    "name": "JPMorgan Chase",
+    "tier": "tier1_product",
+    "min_readiness": 71.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Trees",
+      "DBMS",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "Software Engineer Program (SEP) role building enterprise banking and payment systems. Assesses arrays, strings, trees, Java/Python OOP, SQL databases, REST APIs, and agile software delivery."
+  },
+  {
+    "slug": "morgan-stanley",
+    "name": "Morgan Stanley",
+    "tier": "tier1_product",
+    "min_readiness": 74.0,
+    "focus_topics": [
+      "Trees",
+      "Graphs",
+      "Dynamic Programming",
+      "OS",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Technology Analyst role working on financial risk and institutional trading platforms. Tests trees, graphs, DP, multithreading in C++/Java, operating systems, and SQL query design."
+  },
+  {
+    "slug": "de-shaw",
+    "name": "D. E. Shaw",
+    "tier": "tier1_product",
+    "min_readiness": 84.0,
+    "focus_topics": [
+      "Dynamic Programming",
+      "Graphs",
+      "Trees",
+      "Binary Search",
+      "OS",
+      "DBMS"
+    ],
+    "jd_text": "Member Technical role at a quantitative hedge fund requiring top-tier competitive programming in DP, graphs, trees, binary search, deep OS/DBMS internals, and rigorous mathematical reasoning."
+  },
+  {
+    "slug": "rubrik",
+    "name": "Rubrik",
+    "tier": "tier1_product",
+    "min_readiness": 82.0,
+    "focus_topics": [
+      "Graphs",
+      "Dynamic Programming",
+      "OS",
+      "CN",
+      "Heap / Priority Queue",
+      "Binary Search"
+    ],
+    "jd_text": "Software Engineer building zero-trust cloud data security and distributed backup systems. Tests hard algorithmic coding in graphs, DP, heaps, concurrency, operating systems, and networking."
+  },
+  {
+    "slug": "intuit",
+    "name": "Intuit",
+    "tier": "tier1_product",
+    "min_readiness": 75.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Graphs",
+      "OOP",
+      "DBMS",
+      "CN"
+    ],
+    "jd_text": "Software Engineer 1 working on fintech products like QuickBooks and TurboTax. Focuses on clean OOP architecture, REST services, arrays, trees, graphs, SQL databases, and full-stack craftsmanship."
+  },
+  {
+    "slug": "paypal",
+    "name": "PayPal",
+    "tier": "tier1_product",
+    "min_readiness": 74.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Linked List",
+      "Trees",
+      "Dynamic Programming",
+      "DBMS",
+      "CN"
+    ],
+    "jd_text": "Software Engineer building global digital payments and risk-detection APIs. Assesses arrays, linked lists, trees, DP, database consistency, web security, and backend engineering."
+  },
+  {
+    "slug": "visa",
+    "name": "Visa",
+    "tier": "tier1_product",
+    "min_readiness": 73.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Graphs",
+      "DBMS",
+      "CN",
+      "OOP"
+    ],
+    "jd_text": "Software Engineer New Grad on high-throughput card network authorization systems. Tests arrays, strings, graphs, networking fundamentals, SQL databases, and secure OOP design."
+  },
+  {
+    "slug": "walmart-global-tech",
+    "name": "Walmart Global Tech",
+    "tier": "tier1_product",
+    "min_readiness": 73.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Dynamic Programming",
+      "Greedy",
+      "DBMS",
+      "OOP"
+    ],
+    "jd_text": "Software Engineer II building global retail supply chain and e-commerce services. Evaluates DSA in arrays, trees, DP, greedy algorithms, Java/Spring OOP, and relational/NoSQL databases."
+  },
+  {
+    "slug": "cisco",
+    "name": "Cisco",
+    "tier": "tier1_product",
+    "min_readiness": 73.0,
+    "focus_topics": [
+      "CN",
+      "OS",
+      "Graphs",
+      "Trees",
+      "Bit Manipulation",
+      "Arrays & Hashing"
+    ],
+    "jd_text": "Software Engineer working on networking hardware, cloud security, and routing software. Strongly tests computer networks (TCP/IP, routing), operating systems, graphs, trees, and bit manipulation."
+  },
+  {
+    "slug": "cred",
+    "name": "CRED",
+    "tier": "mid_tier",
+    "min_readiness": 73.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Graphs",
+      "OOP",
+      "DBMS",
+      "CN",
+      "Stack & Queue"
+    ],
+    "jd_text": "Backend & Full-Stack Engineer role in fintech rewards and credit payments. Emphasizes clean machine coding, low-level design, API reliability, relational databases, and practical DSA."
+  },
+  {
+    "slug": "zerodha",
+    "name": "Zerodha",
+    "tier": "mid_tier",
+    "min_readiness": 72.0,
+    "focus_topics": [
+      "CN",
+      "DBMS",
+      "OS",
+      "Arrays & Hashing",
+      "Stack & Queue",
+      "SQL & Databases"
+    ],
+    "jd_text": "Software Developer building lean, high-throughput stock broking systems in Go/Python. Values deep fundamentals in Linux OS, PostgreSQL/SQL performance, HTTP/WebSockets, and practical engineering."
+  },
+  {
+    "slug": "meesho",
+    "name": "Meesho",
+    "tier": "mid_tier",
+    "min_readiness": 71.0,
+    "focus_topics": [
+      "Dynamic Programming",
+      "Trees",
+      "Graphs",
+      "OOP",
+      "DBMS",
+      "Sliding Window"
+    ],
+    "jd_text": "SDE-1 role building high-scale social e-commerce discovery and fulfillment systems. Tests machine coding, OOP design, DP, trees, graphs, sliding window, and database optimization."
+  },
+  {
+    "slug": "groww",
+    "name": "Groww",
+    "tier": "mid_tier",
+    "min_readiness": 70.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Dynamic Programming",
+      "DBMS",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "Software Engineer building retail investing, mutual funds, and stocks platforms. Evaluates DSA problem solving, Java/Spring OOP, ACID database transactions, and low-latency APIs."
+  },
+  {
+    "slug": "paytm",
+    "name": "Paytm",
+    "tier": "mid_tier",
+    "min_readiness": 68.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Linked List",
+      "Trees",
+      "DBMS",
+      "OS",
+      "CN"
+    ],
+    "jd_text": "Software Engineer working on digital wallets, UPI merchant payments, and financial services. Tests arrays, linked lists, trees, SQL indexing, OS concurrency, and REST networking."
+  },
+  {
+    "slug": "juspay",
+    "name": "Juspay",
+    "tier": "mid_tier",
+    "min_readiness": 75.0,
+    "focus_topics": [
+      "Graphs",
+      "Trees",
+      "Dynamic Programming",
+      "OS",
+      "CN",
+      "Binary Search"
+    ],
+    "jd_text": "SDE role building functional, high-reliability payment orchestration rails. Known for challenging graph/tree hackathon rounds, concurrency, thread safety, and strong algorithmic rigor."
+  },
+  {
+    "slug": "postman",
+    "name": "Postman",
+    "tier": "mid_tier",
+    "min_readiness": 74.0,
+    "focus_topics": [
+      "CN",
+      "Arrays & Hashing",
+      "Trees",
+      "Strings",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Software Engineer building collaborative API development and testing platforms. Emphasizes HTTP/REST internals, JavaScript/Node.js systems, trees, strings, clean architecture, and debugging."
+  },
+  {
+    "slug": "browserstack",
+    "name": "BrowserStack",
+    "tier": "mid_tier",
+    "min_readiness": 72.0,
+    "focus_topics": [
+      "OS",
+      "CN",
+      "Arrays & Hashing",
+      "Strings",
+      "Graphs",
+      "OOP"
+    ],
+    "jd_text": "Software Engineer building cloud device farms and automated testing infrastructure. Tests networking, Linux OS processes, practical coding in strings/arrays/graphs, and clean modular design."
+  },
+  {
+    "slug": "freshworks",
+    "name": "Freshworks",
+    "tier": "mid_tier",
+    "min_readiness": 69.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Trees",
+      "DBMS",
+      "OOP",
+      "SQL & Databases"
+    ],
+    "jd_text": "Software Engineer building SaaS customer support and CRM products. Assesses arrays, strings, trees, object-oriented design, relational databases, and full-stack web fundamentals."
+  },
+  {
+    "slug": "zoho",
+    "name": "Zoho",
+    "tier": "mid_tier",
+    "min_readiness": 67.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Two Pointers",
+      "OOP",
+      "DBMS",
+      "Sorting"
+    ],
+    "jd_text": "Member Technical Staff role known for pure logic coding without heavy libraries, matrix/string manipulation, console-based OOP application design, and core DBMS fundamentals."
+  },
+  {
+    "slug": "dream11",
+    "name": "Dream11",
+    "tier": "mid_tier",
+    "min_readiness": 72.0,
+    "focus_topics": [
+      "Heap / Priority Queue",
+      "Graphs",
+      "Dynamic Programming",
+      "DBMS",
+      "CN",
+      "OOP"
+    ],
+    "jd_text": "SDE-1 building real-time fantasy sports leaderboards handling millions of concurrent users. Tests heaps, graphs, DP, caching, database sharding concepts, and high-concurrency APIs."
+  },
+  {
+    "slug": "myntra",
+    "name": "Myntra",
+    "tier": "mid_tier",
+    "min_readiness": 71.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Dynamic Programming",
+      "Greedy",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Software Engineer working on fashion e-commerce catalog, personalization, and checkout systems. Tests DSA in arrays, trees, DP, greedy, low-level OOP design, and SQL optimization."
+  },
+  {
+    "slug": "zepto",
+    "name": "Zepto",
+    "tier": "mid_tier",
+    "min_readiness": 71.0,
+    "focus_topics": [
+      "Graphs",
+      "Sliding Window",
+      "Heap / Priority Queue",
+      "DBMS",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "SDE-1 building 10-minute quick-commerce inventory and dark-store routing systems. Focuses on graphs, priority queues, sliding window, fast backend APIs, and transactional databases."
+  },
+  {
+    "slug": "makemytrip",
+    "name": "MakeMyTrip",
+    "tier": "mid_tier",
+    "min_readiness": 69.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Dynamic Programming",
+      "Graphs",
+      "DBMS",
+      "OOP"
+    ],
+    "jd_text": "Software Engineer building flight, hotel, and holiday search and booking platforms. Evaluates DSA in arrays, trees, DP, graphs, Java OOP design, and database performance."
+  },
+  {
+    "slug": "sprinklr",
+    "name": "Sprinklr",
+    "tier": "mid_tier",
+    "min_readiness": 76.0,
+    "focus_topics": [
+      "Dynamic Programming",
+      "Graphs",
+      "Trees",
+      "Binary Search",
+      "Segment Tree",
+      "DBMS"
+    ],
+    "jd_text": "Product Engineer role building unified enterprise CXM platforms. Known for strong competitive programming rounds covering DP, graphs, trees, binary search, and scalable backend design."
+  },
+  {
+    "slug": "samsung-rd",
+    "name": "Samsung R&D",
+    "tier": "mid_tier",
+    "min_readiness": 70.0,
+    "focus_topics": [
+      "Graphs",
+      "Dynamic Programming",
+      "Backtracking",
+      "OS",
+      "Bit Manipulation",
+      "Trees"
+    ],
+    "jd_text": "Software Engineer at SRI focused on mobile, AI, and embedded platforms. Tests graph traversal (BFS/DFS), backtracking, DP, C/C++ memory management, and operating system fundamentals."
+  },
+  {
+    "slug": "qualcomm",
+    "name": "Qualcomm",
+    "tier": "mid_tier",
+    "min_readiness": 74.0,
+    "focus_topics": [
+      "OS",
+      "Bit Manipulation",
+      "Linked List",
+      "Trees",
+      "CN",
+      "Arrays & Hashing"
+    ],
+    "jd_text": "Associate Engineer building modem, SoC firmware, and wireless systems. Heavily tests C/C++, pointers, bit manipulation, OS scheduling/deadlocks, linked lists, and networking protocols."
+  },
+  {
+    "slug": "intel",
+    "name": "Intel",
+    "tier": "mid_tier",
+    "min_readiness": 72.0,
+    "focus_topics": [
+      "OS",
+      "Bit Manipulation",
+      "Arrays & Hashing",
+      "Trees",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "Software Development Engineer working on compilers, drivers, and cloud optimization. Evaluates operating systems, computer architecture, bit manipulation, C/C++ data structures, and debugging."
+  },
+  {
+    "slug": "sap-labs",
+    "name": "SAP Labs",
+    "tier": "mid_tier",
+    "min_readiness": 69.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "SQL & Databases",
+      "DBMS",
+      "OOP",
+      "OS"
+    ],
+    "jd_text": "Associate Developer building enterprise ERP and cloud analytics suites. Tests arrays, trees, relational database design, SQL queries, OOP principles, and core OS concepts."
+  },
+  {
+    "slug": "american-express",
+    "name": "American Express",
+    "tier": "mid_tier",
+    "min_readiness": 71.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Trees",
+      "DBMS",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "Software Engineer I working on global card services, fraud analytics, and payment APIs. Assesses arrays, strings, trees, Java/Python OOP, SQL databases, and REST architecture."
+  },
+  {
+    "slug": "ibm",
+    "name": "IBM",
+    "tier": "services",
+    "min_readiness": 61.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "SQL & Databases",
+      "DBMS",
+      "OOP",
+      "CN"
+    ],
+    "jd_text": "Associate System Engineer & Software Developer role focusing on hybrid cloud, enterprise APIs, arrays/strings coding, SQL databases, OOP fundamentals, and Linux/networking basics."
+  },
+  {
+    "slug": "wipro-elite",
+    "name": "Wipro Elite",
+    "tier": "services",
+    "min_readiness": 54.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Sorting",
+      "OOP",
+      "DBMS",
+      "SQL & Databases"
+    ],
+    "jd_text": "Project Engineer role evaluating quantitative aptitude, coding in arrays, strings, and sorting, core Java/Python OOP concepts, and basic SQL queries."
+  },
+  {
+    "slug": "hcltech",
+    "name": "HCLTech",
+    "tier": "services",
+    "min_readiness": 53.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "OOP",
+      "DBMS",
+      "OS",
+      "CN"
+    ],
+    "jd_text": "Graduate Engineer Trainee role assessing foundational programming in arrays and strings, object-oriented concepts, DBMS normalization, OS basics, and computer networks."
+  },
+  {
+    "slug": "tech-mahindra",
+    "name": "Tech Mahindra",
+    "tier": "services",
+    "min_readiness": 52.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Sorting",
+      "OOP",
+      "DBMS",
+      "CN"
+    ],
+    "jd_text": "Associate Software Engineer role testing logical aptitude, foundational coding in arrays/strings/sorting, OOP principles, SQL fundamentals, and telecom/web networking basics."
+  },
+  {
+    "slug": "capgemini",
+    "name": "Capgemini",
+    "tier": "services",
+    "min_readiness": 55.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Linked List",
+      "OOP",
+      "DBMS",
+      "CN"
+    ],
+    "jd_text": "Senior Analyst / Software Engineer track evaluating pseudocode, data structures (arrays, strings, linked lists), OOP design, DBMS queries, and cloud/networking essentials."
+  },
+  {
+    "slug": "ltimindtree",
+    "name": "LTIMindtree",
+    "tier": "services",
+    "min_readiness": 57.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Strings",
+      "Stack & Queue",
+      "SQL & Databases",
+      "DBMS",
+      "OOP"
+    ],
+    "jd_text": "Graduate Engineer role testing coding in arrays, strings, stacks, queues, relational SQL joins, object-oriented programming, and enterprise web development basics."
+  },
+  {
+    "slug": "persistent-systems",
+    "name": "Persistent Systems",
+    "tier": "services",
+    "min_readiness": 60.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Linked List",
+      "Trees",
+      "DBMS",
+      "OS",
+      "OOP"
+    ],
+    "jd_text": "Software Engineer role in digital engineering and SaaS product delivery. Tests arrays, linked lists, trees, SQL optimization, operating systems, and clean OOP code."
+  },
+  {
+    "slug": "expedia",
+    "name": "Expedia",
+    "tier": "mid_tier",
+    "min_readiness": 73.0,
+    "focus_topics": [
+      "Arrays & Hashing",
+      "Trees",
+      "Graphs",
+      "Dynamic Programming",
+      "OOP",
+      "DBMS"
+    ],
+    "jd_text": "Software Development Engineer I building global travel search and booking platforms. Evaluates arrays, trees, graphs, dynamic programming, object-oriented design, and backend APIs."
+  }
+]

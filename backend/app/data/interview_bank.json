@@ -1,0 +1,242 @@
+[
+  {
+    "id": "dsa-01",
+    "category": "DSA",
+    "difficulty": "Medium",
+    "question": "Explain how Dijkstra's shortest path algorithm works, its time complexity with a binary heap, and why it fails with negative edge weights.",
+    "model_answer": "Dijkstra's algorithm finds single-source shortest paths in a weighted graph with non-negative edges using a greedy strategy and a min-priority queue. It initializes the source distance to zero and others to infinity, repeatedly extracts the unvisited vertex with minimum distance, and relaxes its outgoing edges. With an adjacency list and binary heap, time complexity is O((V + E) log V). It fails with negative edge weights because once a vertex is finalized as visited, a later negative edge could yield a shorter path, violating the greedy invariant; Bellman-Ford handles negative edges instead.",
+    "rubric_keywords": ["priority queue", "greedy", "relaxation", "non-negative", "O((V + E) log V)", "Bellman-Ford"]
+  },
+  {
+    "id": "dsa-02",
+    "category": "DSA",
+    "difficulty": "Medium",
+    "question": "Compare memoization (top-down) and tabulation (bottom-up) in Dynamic Programming, including space optimization trade-offs.",
+    "model_answer": "Memoization is a top-down recursive approach that caches subproblem results in a map or array, solving only reachable states but incurring recursion stack overhead. Tabulation is a bottom-up iterative approach that fills a DP table in topological order, avoiding stack overflow and enabling rolling-array space optimization when states depend only on previous rows.",
+    "rubric_keywords": ["top-down", "bottom-up", "recursion", "cache", "stack", "space optimization"]
+  },
+  {
+    "id": "dsa-03",
+    "category": "DSA",
+    "difficulty": "Easy",
+    "question": "How does a Hash Table handle collisions, and how does load factor affect average vs worst-case lookup complexity?",
+    "model_answer": "Hash tables map keys to buckets via a hash function and resolve collisions using separate chaining (linked lists or balanced trees per bucket) or open addressing (linear probing, quadratic probing, double hashing). When load factor (n/m) stays bounded via dynamic resizing and rehashing, average lookup is O(1); with poor hashing or excessive collisions, worst-case lookup degrades to O(n).",
+    "rubric_keywords": ["separate chaining", "open addressing", "load factor", "rehashing", "O(1)", "O(n)"]
+  },
+  {
+    "id": "dsa-04",
+    "category": "DSA",
+    "difficulty": "Medium",
+    "question": "When would you use a Trie instead of a Hash Map for string operations, and what are its space-time trade-offs?",
+    "model_answer": "A Trie (prefix tree) stores characters along edges so prefix searches, autocomplete, and lexicographical ordering run in O(L) time where L is word length, without hash collisions. Unlike a hash map, a trie supports efficient prefix queries, though it consumes more memory due to child pointer arrays unless compressed via a radix tree.",
+    "rubric_keywords": ["prefix", "O(L)", "autocomplete", "memory", "hash collisions", "radix"]
+  },
+  {
+    "id": "dsa-05",
+    "category": "DSA",
+    "difficulty": "Medium",
+    "question": "Explain Union-Find (Disjoint Set Union) with path compression and union by rank.",
+    "model_answer": "Disjoint Set Union maintains connected components with find and union operations. Path compression flattens the tree during find by pointing visited nodes directly to the root, while union by rank or size attaches the shallower tree under the deeper root. Together they achieve amortized O(alpha(N)) nearly constant time per operation, ideal for Kruskal's MST and cycle detection.",
+    "rubric_keywords": ["path compression", "union by rank", "amortized", "inverse Ackermann", "Kruskal", "connected components"]
+  },
+  {
+    "id": "dsa-06",
+    "category": "DSA",
+    "difficulty": "Hard",
+    "question": "How does QuickSort achieve O(n log n) average time, when does it degrade to O(n^2), and how does MergeSort compare?",
+    "model_answer": "QuickSort partitions the array around a pivot in-place with O(log n) auxiliary stack space and excellent cache locality, achieving O(n log n) average time. Poor pivot choices on sorted inputs degrade it to O(n^2), mitigated by randomized pivots or median-of-three. MergeSort guarantees O(n log n) worst-case time and stability, at the cost of O(n) extra memory.",
+    "rubric_keywords": ["pivot", "partition", "in-place", "O(n^2)", "randomized", "stable", "O(n)"]
+  },
+  {
+    "id": "dbms-01",
+    "category": "DBMS",
+    "difficulty": "Medium",
+    "question": "Explain the ACID properties of database transactions with a concrete banking transfer example.",
+    "model_answer": "Atomicity ensures debit and credit either both succeed or both roll back completely. Consistency guarantees database invariants like non-negative balances and total conservation hold before and after the transaction. Isolation prevents concurrent transfers from observing intermediate uncommitted balances. Durability guarantees committed transfers survive power failures via write-ahead logging (WAL).",
+    "rubric_keywords": ["Atomicity", "Consistency", "Isolation", "Durability", "rollback", "WAL"]
+  },
+  {
+    "id": "dbms-02",
+    "category": "DBMS",
+    "difficulty": "Medium",
+    "question": "Why do relational databases use B+ Trees instead of Binary Search Trees or Hash Indexes for primary indexing?",
+    "model_answer": "B+ Trees have high fan-out matching disk page sizes, keeping tree height very low and minimizing disk I/O. All actual row pointers or records reside in linked leaf nodes, making range scans and sorted traversals fast, whereas hash indexes only support equality lookups and BSTs suffer excessive height and poor cache locality.",
+    "rubric_keywords": ["fan-out", "disk I/O", "leaf nodes", "range scans", "hash index", "height"]
+  },
+  {
+    "id": "dbms-03",
+    "category": "DBMS",
+    "difficulty": "Hard",
+    "question": "Contrast the four SQL isolation levels and the concurrency anomalies each prevents.",
+    "model_answer": "Read Uncommitted allows dirty reads, non-repeatable reads, and phantom reads. Read Committed prevents dirty reads by reading only committed data. Repeatable Read prevents dirty and non-repeatable reads via row locks or MVCC snapshots. Serializable prevents all three including phantom reads, ensuring execution is equivalent to some serial order.",
+    "rubric_keywords": ["dirty read", "non-repeatable read", "phantom read", "MVCC", "Read Committed", "Serializable"]
+  },
+  {
+    "id": "dbms-04",
+    "category": "DBMS",
+    "difficulty": "Medium",
+    "question": "Explain database normalization from 1NF through BCNF and when denormalization is justified.",
+    "model_answer": "1NF enforces atomic attributes. 2NF removes partial dependencies on composite primary keys. 3NF eliminates transitive dependencies of non-key attributes. BCNF requires every determinant to be a superkey, eliminating redundancy and update anomalies. Denormalization is justified in read-heavy analytics or high-throughput paths to avoid expensive multi-table joins at the cost of write complexity.",
+    "rubric_keywords": ["atomic", "partial dependency", "transitive dependency", "superkey", "BCNF", "denormalization"]
+  },
+  {
+    "id": "dbms-05",
+    "category": "DBMS",
+    "difficulty": "Easy",
+    "question": "What is the difference between a Clustered Index and a Non-Clustered Index?",
+    "model_answer": "A clustered index dictates the physical storage order of table rows on disk, so a table can have only one clustered index and range queries on it are very fast. A non-clustered index stores sorted key copies with pointers (row IDs or primary keys) back to the table, allowing multiple indexes per table at the cost of extra storage and write overhead.",
+    "rubric_keywords": ["physical order", "one per table", "pointers", "lookup", "write overhead"]
+  },
+  {
+    "id": "dbms-06",
+    "category": "DBMS",
+    "difficulty": "Medium",
+    "question": "How does Write-Ahead Logging (WAL) guarantee Atomicity and Durability during a database crash?",
+    "model_answer": "WAL requires all modifications to be appended sequentially to a durable log on disk before dirty data pages are flushed. On crash recovery, the database replays redo records for committed transactions to ensure durability and applies undo records for uncommitted transactions to guarantee atomicity, using checkpoints to bound recovery time.",
+    "rubric_keywords": ["sequential", "redo", "undo", "checkpoint", "dirty pages", "crash recovery"]
+  },
+  {
+    "id": "os-01",
+    "category": "OS",
+    "difficulty": "Easy",
+    "question": "What are the key differences between a Process and a Thread, including memory sharing and context switching cost?",
+    "model_answer": "A process is an isolated program instance with its own virtual address space, file descriptors, and PCB, making context switches heavier due to TLB/page-table switches. Threads within a process share code, heap, and open files while maintaining private stacks and registers, making thread creation and context switching much faster but requiring synchronization to prevent race conditions.",
+    "rubric_keywords": ["address space", "shared heap", "private stack", "context switch", "TLB", "synchronization"]
+  },
+  {
+    "id": "os-02",
+    "category": "OS",
+    "difficulty": "Medium",
+    "question": "State the four Coffman conditions required for a deadlock and explain two practical strategies to handle deadlocks.",
+    "model_answer": "Deadlock requires Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait simultaneously. Prevention breaks one condition, such as enforcing a global lock ordering to eliminate circular wait. Avoidance uses algorithms like Banker's algorithm to keep the system in a safe state, while detection-and-recovery uses resource allocation graphs to abort or preempt cyclic processes.",
+    "rubric_keywords": ["Mutual Exclusion", "Hold and Wait", "No Preemption", "Circular Wait", "lock ordering", "Banker"]
+  },
+  {
+    "id": "os-03",
+    "category": "OS",
+    "difficulty": "Medium",
+    "question": "Explain how Virtual Memory, Page Tables, and the TLB work together to translate virtual addresses to physical addresses.",
+    "model_answer": "Virtual memory splits a process's address space into fixed-size pages mapped to physical frames via per-process page tables. The MMU first checks the Translation Lookaside Buffer (TLB), a fast hardware cache of recent mappings; on a TLB miss, it walks the multi-level page table. If the page is not in RAM, a page fault triggers the OS to load it from disk.",
+    "rubric_keywords": ["pages", "frames", "MMU", "TLB", "page table", "page fault"]
+  },
+  {
+    "id": "os-04",
+    "category": "OS",
+    "difficulty": "Medium",
+    "question": "Compare Mutexes and Semaphores, and explain how Priority Inversion occurs.",
+    "model_answer": "A mutex is a binary locking primitive with strict ownership—only the thread that acquires it can release it—used for mutual exclusion. A counting semaphore has no ownership and signals resource availability across threads or producer-consumer queues. Priority inversion happens when a high-priority thread waits on a mutex held by a low-priority thread preempted by a medium-priority thread, solved via priority inheritance.",
+    "rubric_keywords": ["ownership", "mutual exclusion", "counting semaphore", "signaling", "priority inversion", "priority inheritance"]
+  },
+  {
+    "id": "os-05",
+    "category": "OS",
+    "difficulty": "Medium",
+    "question": "What is Thrashing in an Operating System, what causes it, and how can it be mitigated?",
+    "model_answer": "Thrashing occurs when the combined working sets of active processes exceed available physical RAM, causing continuous page faults so the CPU spends more time paging than executing instructions. It is mitigated by tracking each process's working set, suspending processes to reduce the degree of multiprogramming, or applying page-fault frequency control.",
+    "rubric_keywords": ["working set", "page faults", "CPU utilization", "multiprogramming", "paging"]
+  },
+  {
+    "id": "os-06",
+    "category": "OS",
+    "difficulty": "Easy",
+    "question": "Compare Preemptive and Non-Preemptive CPU scheduling algorithms such as Round Robin, SJF, and Priority Scheduling.",
+    "model_answer": "Non-preemptive scheduling (FCFS, non-preemptive SJF) lets a running process hold the CPU until it blocks or finishes, risking convoy effects. Preemptive scheduling (Round Robin with time quantum, SRTF) interrupts processes for responsive time-sharing at the cost of context-switch overhead. Priority scheduling risks starvation of low-priority jobs, mitigated using aging.",
+    "rubric_keywords": ["time quantum", "Round Robin", "SJF", "convoy effect", "starvation", "aging"]
+  },
+  {
+    "id": "cn-01",
+    "category": "CN",
+    "difficulty": "Easy",
+    "question": "Explain the TCP 3-way handshake and how TCP guarantees reliable, ordered delivery compared to UDP.",
+    "model_answer": "TCP establishes a connection via SYN, SYN-ACK, and ACK packets to synchronize sequence numbers. Reliability and ordering are enforced via sequence numbers, acknowledgments, retransmissions on timeout, checksums, sliding-window flow control, and congestion control. UDP is connectionless without delivery guarantees, offering lower latency for real-time streaming or DNS.",
+    "rubric_keywords": ["SYN", "SYN-ACK", "ACK", "sequence numbers", "flow control", "congestion control", "UDP"]
+  },
+  {
+    "id": "cn-02",
+    "category": "CN",
+    "difficulty": "Medium",
+    "question": "Walk through what happens end-to-end when you enter an HTTPS URL into a browser and press Enter.",
+    "model_answer": "The browser resolves the domain to an IP via browser/OS cache and recursive DNS lookup, opens a TCP connection using the 3-way handshake, negotiates encryption and validates the server's X.509 certificate during the TLS handshake, sends an HTTP GET request over the encrypted channel, and parses the server's HTML/CSS/JS response to construct the DOM and render the page.",
+    "rubric_keywords": ["DNS", "TCP", "TLS", "certificate", "HTTP GET", "DOM"]
+  },
+  {
+    "id": "cn-03",
+    "category": "CN",
+    "difficulty": "Medium",
+    "question": "How does HTTPS/TLS combine asymmetric and symmetric encryption during a handshake?",
+    "model_answer": "During the TLS handshake, the server proves identity using an X.509 certificate signed by a trusted CA, and asymmetric cryptography (RSA or ECDHE key exchange) securely establishes a shared session key. Once negotiated, bulk application data is encrypted with fast symmetric ciphers like AES-GCM, providing confidentiality, integrity, and forward secrecy.",
+    "rubric_keywords": ["asymmetric", "symmetric", "X.509", "CA", "ECDHE", "session key", "forward secrecy"]
+  },
+  {
+    "id": "cn-04",
+    "category": "CN",
+    "difficulty": "Medium",
+    "question": "Compare HTTP/1.1, HTTP/2, and HTTP/3 in terms of multiplexing and head-of-line blocking.",
+    "model_answer": "HTTP/1.1 uses text framing and suffers application-layer head-of-line blocking, requiring multiple parallel TCP connections. HTTP/2 introduces binary framing, header compression (HPACK), and stream multiplexing over a single TCP connection, though TCP packet loss still causes transport-layer HOL blocking. HTTP/3 runs over QUIC (UDP), giving independent streams and faster 0-RTT/1-RTT handshakes.",
+    "rubric_keywords": ["multiplexing", "head-of-line blocking", "binary framing", "QUIC", "UDP", "TCP"]
+  },
+  {
+    "id": "cn-05",
+    "category": "CN",
+    "difficulty": "Easy",
+    "question": "What is the difference between a Layer 4 and a Layer 7 Load Balancer?",
+    "model_answer": "A Layer 4 load balancer routes traffic based on transport-layer metadata like IP address and TCP/UDP port without inspecting application payloads, delivering very high throughput and low latency. A Layer 7 load balancer terminates HTTP/TLS and inspects URLs, headers, and cookies, enabling path-based routing, caching, and WAF rules at slightly higher CPU cost.",
+    "rubric_keywords": ["IP", "port", "TCP", "HTTP", "headers", "path-based routing", "TLS termination"]
+  },
+  {
+    "id": "cn-06",
+    "category": "CN",
+    "difficulty": "Medium",
+    "question": "Explain TCP Congestion Control phases: Slow Start, Congestion Avoidance, Fast Retransmit, and Fast Recovery.",
+    "model_answer": "Slow Start exponentially doubles the congestion window (cwnd) each RTT until reaching ssthresh. Congestion Avoidance then increases cwnd linearly (additive increase) to probe bandwidth safely. Upon receiving three duplicate ACKs, Fast Retransmit immediately resends the lost segment and Fast Recovery halves cwnd (multiplicative decrease) instead of dropping back to 1 MSS.",
+    "rubric_keywords": ["Slow Start", "cwnd", "ssthresh", "Congestion Avoidance", "duplicate ACK", "AIMD"]
+  },
+  {
+    "id": "oop-01",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "question": "Explain all five SOLID principles with brief examples of how each improves maintainability.",
+    "model_answer": "Single Responsibility gives each class one reason to change. Open/Closed lets behavior be extended via abstractions without modifying tested code. Liskov Substitution ensures subclasses honor parent contracts. Interface Segregation splits fat interfaces into focused client contracts. Dependency Inversion decouples high-level business logic from low-level implementations via interfaces.",
+    "rubric_keywords": ["Single Responsibility", "Open/Closed", "Liskov", "Interface Segregation", "Dependency Inversion", "abstraction"]
+  },
+  {
+    "id": "oop-02",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "question": "Contrast compile-time polymorphism and runtime polymorphism, and explain how dynamic dispatch works.",
+    "model_answer": "Compile-time polymorphism (method or operator overloading, generics/templates) resolves calls statically during compilation. Runtime polymorphism (method overriding via inheritance or interfaces) resolves the target method dynamically based on the object's actual runtime type, typically implemented via a virtual method table (vtable) pointer.",
+    "rubric_keywords": ["overloading", "overriding", "static", "dynamic dispatch", "vtable", "runtime"]
+  },
+  {
+    "id": "oop-03",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "question": "Why is Composition generally preferred over Inheritance in object-oriented design?",
+    "model_answer": "Inheritance creates tight coupling between parent and child classes, exposes internal parent details, and leads to fragile base classes and rigid hierarchies. Composition assembles behavior by holding references to small focused collaborator interfaces, allowing runtime behavior swapping, easier unit testing via mocks, and avoiding multiple-inheritance diamond conflicts.",
+    "rubric_keywords": ["tight coupling", "fragile base class", "collaborator", "runtime", "testability", "diamond"]
+  },
+  {
+    "id": "oop-04",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "question": "Compare the Strategy Pattern and the Factory Pattern, giving a real backend use case for each.",
+    "model_answer": "The Strategy Pattern encapsulates interchangeable algorithms behind a common interface so behavior can be selected or swapped at runtime—for example, switching between payment gateways or pricing calculators. The Factory Pattern centralizes object creation logic and decouples callers from concrete subclasses—for example, instantiating the right LLM or scraper client from configuration.",
+    "rubric_keywords": ["Strategy", "interchangeable", "runtime", "Factory", "object creation", "decouple"]
+  },
+  {
+    "id": "oop-05",
+    "category": "OOP",
+    "difficulty": "Easy",
+    "question": "What is the difference between an Abstract Class and an Interface, and when should you choose each?",
+    "model_answer": "An abstract class can hold shared state (instance fields), constructors, and partial concrete method implementations, representing an 'is-a' base template with single inheritance in most languages. An interface defines a pure behavioral contract ('can-do') that unrelated classes can implement multiply, ideal for dependency inversion and plugin contracts.",
+    "rubric_keywords": ["state", "constructor", "partial implementation", "contract", "multiple implementation"]
+  },
+  {
+    "id": "oop-06",
+    "category": "OOP",
+    "difficulty": "Medium",
+    "question": "Explain Dependency Injection and how it enables clean layered architecture and unit testing.",
+    "model_answer": "Dependency Injection supplies a class's collaborators (such as repositories or HTTP clients) from the outside via constructor or method parameters rather than instantiating them internally. This enforces Dependency Inversion, decouples business services from concrete infrastructure, and makes unit testing straightforward by injecting in-memory fakes or mocks.",
+    "rubric_keywords": ["constructor", "collaborators", "Dependency Inversion", "decouple", "mocks", "unit testing"]
+  }
+]

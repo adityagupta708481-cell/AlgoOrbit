@@ -1,0 +1,194 @@
+[
+  {
+    "subject": "DBMS",
+    "topic_name": "ER Modeling & Relational Schema",
+    "description": "Entity-relationship diagrams, cardinality constraints, keys, and schema mapping.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "DBMS",
+    "topic_name": "Normalization (1NF to BCNF & 4NF)",
+    "description": "Functional dependencies, lossless joins, dependency preservation, and anomaly elimination.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "DBMS",
+    "topic_name": "SQL Queries, Joins & Window Functions",
+    "description": "Inner/outer joins, subqueries, CTEs, aggregation, and analytical window functions.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "DBMS",
+    "topic_name": "Indexing & B+ Trees",
+    "description": "Clustered vs non-clustered indexes, B+ tree traversal, covering indexes, and query plans.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "DBMS",
+    "topic_name": "Transactions & ACID Properties",
+    "description": "Atomicity, consistency, isolation, durability, and commit/rollback protocols.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "DBMS",
+    "topic_name": "Concurrency Control & Isolation Levels",
+    "description": "2PL, MVCC, dirty/non-repeatable/phantom reads, and serializability.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "DBMS",
+    "topic_name": "Recovery & Write-Ahead Logging (WAL)",
+    "description": "Undo/redo logs, checkpoints, ARIES recovery, and crash consistency.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "DBMS",
+    "topic_name": "Sharding, Replication & NoSQL Trade-offs",
+    "description": "Horizontal partitioning, leader-follower replication, CAP theorem, and document/KV stores.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "Processes, Threads & Context Switching",
+    "description": "PCB, TCB, user vs kernel threads, process states, and fork/exec lifecycle.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "CPU Scheduling Algorithms",
+    "description": "FCFS, SJF, SRTF, Round Robin, priority scheduling, and starvation/aging.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "Process Synchronization & Locks",
+    "description": "Critical section, mutexes, semaphores, monitors, and producer-consumer patterns.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "Deadlocks & Banker's Algorithm",
+    "description": "Coffman conditions, deadlock prevention, avoidance, detection, and recovery.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "Virtual Memory, Paging & Segmentation",
+    "description": "Page tables, multi-level paging, TLB hits/misses, and address translation.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "Page Replacement & Thrashing",
+    "description": "FIFO, LRU, Optimal, Belady's anomaly, working set model, and thrashing mitigation.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "File Systems & Disk Scheduling",
+    "description": "Inodes, directory structures, journaling file systems, and SCAN/C-SCAN scheduling.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "OS",
+    "topic_name": "System Calls, Interrupts & IPC",
+    "description": "User/kernel mode transitions, pipes, shared memory, message queues, and signals.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "OSI & TCP/IP Reference Models",
+    "description": "Layer responsibilities, encapsulation, PDU units, and protocol stack mapping.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "TCP vs UDP & 3-Way Handshake",
+    "description": "Connection setup/teardown, flow control, sliding window, and congestion control (AIMD).",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "IP Addressing, Subnetting & CIDR",
+    "description": "IPv4/IPv6 headers, subnet masks, NAT, ARP, and ICMP diagnostics.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "Routing Algorithms & BGP/OSPF",
+    "description": "Distance-vector vs link-state routing, Dijkstra, Bellman-Ford, and autonomous systems.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "HTTP/HTTPS, REST & WebSockets",
+    "description": "HTTP/1.1 vs HTTP/2 vs HTTP/3, status codes, headers, cookies, CORS, and persistent sockets.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "DNS Resolution & CDN Caching",
+    "description": "Recursive vs iterative lookups, DNS record types, TTL, and edge caching.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "TLS/SSL Handshake & Network Security",
+    "description": "Symmetric/asymmetric encryption, X.509 certificates, PKI, and common attacks.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "CN",
+    "topic_name": "Load Balancers, Proxies & Firewalls",
+    "description": "L4 vs L7 load balancing, reverse proxies, health checks, and rate limiting.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "Four Pillars: Encapsulation, Abstraction, Inheritance, Polymorphism",
+    "description": "Access modifiers, interfaces vs abstract classes, and compile-time vs runtime dispatch.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "SOLID Design Principles",
+    "description": "Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "Constructors, Destructors & Memory Management",
+    "description": "Shallow vs deep copy, RAII, garbage collection, and object lifecycle.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "Composition vs Inheritance & Mixins",
+    "description": "Favoring object composition, avoiding fragile base classes, and diamond problem resolution.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "Creational Design Patterns",
+    "description": "Singleton, Factory Method, Abstract Factory, Builder, and Prototype patterns.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "Structural Design Patterns",
+    "description": "Adapter, Decorator, Facade, Proxy, and Composite patterns.",
+    "interview_weight": "medium"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "Behavioral Design Patterns",
+    "description": "Strategy, Observer, Command, State, and Template Method patterns.",
+    "interview_weight": "high"
+  },
+  {
+    "subject": "OOP",
+    "topic_name": "Low-Level Design (LLD) & UML Class Diagrams",
+    "description": "Association, aggregation, composition, dependency injection, and extensible API modeling.",
+    "interview_weight": "high"
+  }
+]
